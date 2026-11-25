@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1795583896112",
+      "sessionId": "sess-python",
+      "question": "select_related() prefetch_related()",
+      "answer": "Both select_related() and prefetch_related() are Django ORM optimization methods used to reduce the number of database queries and solve the N+1 query problem.\n\nThe main difference is:\n- select_related() uses SQL JOIN.\n- prefetch_related() uses separate SQL queries and combines the results in Python.\n1. select_related()\nDefinition:\n\nselect_related() is a Django ORM method that retrieves related objects in a single database query using SQL JOIN. It is used for ForeignKey and OneToOneField relationships.\nprefetch_related()\nDefinition:\n\nprefetch_related() is a Django ORM method that retrieves related objects using separate database queries and joins the results in Python. It is mainly used for ManyToManyField and reverse ForeignKey relationships."
+    },
+    {
       "id": "qa-1793697883081",
       "sessionId": "sess-1793558812299",
       "question": "questions",
