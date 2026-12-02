@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796219024536",
+      "sessionId": "sess-pyspark",
+      "question": "What are your roles and responsibilities?",
+      "answer": "My primary responsibility is backend development using Python, SQL and lambda.\n\nMy day-to-day responsibilities include:\n1. Developing API's using aws.\n2. Writing business logic according to client requirements.\n3. Working with SQL Server and PostgreSQL databases.\n4. Developing AWS Lambda functions for background processing.\n5. Integrating third-party APIs and services.\n6. Debugging application and production issues.\n7. Optimizing SQL queries and Python code.\n8. Reviewing existing code and implementing enhancements.\n9. Testing APIs and handling edge cases.\n10. Coordinating with team members to understand requirements and deliver tasks.\nApart from development, I also participate in discussions regarding technical implementation and help resolve issues whenever required."
+    },
+    {
       "id": "qa-1796218949129",
       "sessionId": "sess-pyspark",
       "question": "Explain your current project and its architecture.",
