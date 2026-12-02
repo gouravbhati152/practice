@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796218949129",
+      "sessionId": "sess-pyspark",
+      "question": "Explain your current project and its architecture.",
+      "answer": "Currently, I am working on a financial domain project called Structured Product Maturity and Tax Calculation System.\n\nThe main purpose of this project is to manage structured product investments, track their transcation, handle redemptions and tax.\n\nWe have different modules that handle investment transactions, maturity calculations, tax and reporting.\n\nFrom the technical perspective:\n1. We use Python and AWS lambda for backend development and REST APIs.\n2. We use MS SQL Server and PostgreSQL for database operations.\n3. We use SQLAlchemy and pyodbc for database interactions in certain processing modules.\n4. We use AWS Lambda for serverless background processing.\n5. API Gateway is used to expose APIs.\n6. AWS S3 is used for storing files.\n7. Cognito is used for authentication-related workflows.\n8. CloudWatch is used for monitoring Lambda executions and debugging issues.\nWe also have scheduled processing that fetches newly created or updated transactions and processes them incrementally instead of processing all records every time.\n\nMy primary responsibility is on the backend side, where I develop business logic, APIs, database operations and AWS integrations."
+    },
+    {
       "id": "qa-1795583896112",
       "sessionId": "sess-python",
       "question": "select_related() prefetch_related()",
