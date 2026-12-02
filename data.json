@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220467811",
+      "sessionId": "sess-pyspark",
+      "question": "Have you ever made a mistake in production? How did you handle it?",
+      "answer": "Whenever a production issue occurs due to a code change, my first priority is to understand its impact and minimize disruption.\n\nI would immediately inform the concerned team, investigate the logs and identify the root cause.\n\nIf the issue is critical, I would coordinate with the team to roll back the deployment or apply a suitable hotfix.\n\nAfter resolving it, I would perform proper testing and identify preventive measures.\n\nI believe mistakes can happen, but taking ownership and ensuring they do not happen again is important.\n\nNote: If you have an actual production mistake, use that example instead of claiming this hypothetical situation happened."
+    },
+    {
       "id": "qa-1796220435452",
       "sessionId": "sess-pyspark",
       "question": "How do you handle pressure?",
