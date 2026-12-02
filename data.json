@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796221437573",
+      "sessionId": "sess-pyspark",
+      "question": "why you want to join company?",
+      "answer": "I want to join Deloitte because I am looking for a structured and professional work environment where I can continuously learn and grow.\n\nI also want to get exposure to diverse projects, different technologies and business domains, which will help me expand my technical knowledge.\n\nAnother important reason is that I want to develop my client-facing skills, understand business requirements directly from clients and improve my communication and problem-solving abilities.\n\nMost importantly, I am looking for a long-term career opportunity where I can take on more responsibilities, contribute to the organization and grow professionally.\n\nI believe Deloitte can provide me with the right platform to achieve these goals."
+    },
+    {
       "id": "qa-1796221309276",
       "sessionId": "sess-pyspark",
       "question": "what if the client requirement has been changes at last moment?",
