@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220331131",
+      "sessionId": "sess-pyspark",
+      "question": "How do you start your day?",
+      "answer": "I usually start my day by checking my emails and messages to see if there are any important updates or urgent issues.\n\nThen I check my assigned tasks and review the priorities for the day.\n\nI also connect with my team during daily discussions or stand-ups to understand the current progress and any blockers.\n\nAfter that, I start working on my planned development tasks.\n\nIf there is any production issue or high-priority requirement, I prioritize that accordingly."
+    },
+    {
       "id": "qa-1796220283380",
       "sessionId": "sess-pyspark",
       "question": "How do you handle database performance issues?",
