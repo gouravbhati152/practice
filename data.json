@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220568092",
+      "sessionId": "sess-pyspark",
+      "question": "Have you mentored or helped junior developers?",
+      "answer": "Yes, whenever junior developers face difficulties, I try to help them understand the problem.\n\nFor example, I can help them understand Django ORM concepts like select_related and prefetch_related, API development, database queries and Python concepts.\n\nI prefer explaining the logic with practical examples rather than simply giving them the solution.\n\nI also encourage them to debug issues independently so that they develop problem-solving skills."
+    },
+    {
       "id": "qa-1796220539299",
       "sessionId": "sess-pyspark",
       "question": ". What would you do if you disagreed with a technical decision?",
