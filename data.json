@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220539299",
+      "sessionId": "sess-pyspark",
+      "question": ". What would you do if you disagreed with a technical decision?",
+      "answer": "I would first understand why that technical decision was made.\n\nIf I see any potential issue, I would explain my concerns with technical reasoning.\n\nI would also suggest an alternative approach and compare both approaches based on performance, scalability, maintainability and complexity.\n\nIf the final decision is different from my suggestion, I would respect it and contribute to implementing it successfully."
+    },
+    {
       "id": "qa-1796220528572",
       "sessionId": "sess-pyspark",
       "question": "How do you handle changing client requirements?",
