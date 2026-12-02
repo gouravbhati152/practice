@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220419854",
+      "sessionId": "sess-pyspark",
+      "question": "What if a team member is not contributing?",
+      "answer": "First, I would try to understand why the team member is not contributing.\n\nThere might be some technical difficulties, workload issues or a lack of clarity regarding the task.\n\nI would communicate with them and try to understand the problem.\n\nIf they need technical assistance, I would help them.\n\nIf the issue continues and affects delivery, I would communicate it to the team lead or manager professionally.\n\nMy focus would be on resolving the problem rather than blaming anyone."
+    },
+    {
       "id": "qa-1796220400976",
       "sessionId": "sess-pyspark",
       "question": "How do you handle disagreements with your manager?",
