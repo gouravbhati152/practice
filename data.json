@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796219994160",
+      "sessionId": "sess-pyspark",
+      "question": "How do you handle production issues?",
+      "answer": "Whenever a production issue occurs, I follow a systematic approach.\n\nFirst, I understand the issue and identify which functionality is affected.\n\nThen:\n1. I check application logs and AWS CloudWatch logs.\n2. I identify the API, Lambda function or database operation causing the issue.\n3. I try to reproduce the issue in a lower environment.\n4. I identify the root cause.\n5. I discuss the impact and possible solution with my team.\n6. I implement and test the fix.\n7. After approval, we deploy the changes.\n8. Finally, I monitor the application to ensure the issue is resolved.\nMy priority is always to minimize business impact and resolve the root cause rather than just fixing the symptoms."
+    },
+    {
       "id": "qa-1796219959918",
       "sessionId": "sess-pyspark",
       "question": "What was the most complex bug you resolved?",
