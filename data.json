@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220400976",
+      "sessionId": "sess-pyspark",
+      "question": "How do you handle disagreements with your manager?",
+      "answer": "I believe disagreements are normal in a professional environment.\n\nIf I disagree with my manager regarding a technical approach, I first try to understand their perspective.\n\nThen I explain my approach with proper technical reasoning, including its advantages and disadvantages.\n\nIf possible, I provide examples or data to support my suggestion.\n\nUltimately, once the team makes a decision, I respect it and work towards the common objective."
+    },
+    {
       "id": "qa-1796220380644",
       "sessionId": "sess-pyspark",
       "question": "What happens if you cannot complete a task before the deadline?",
