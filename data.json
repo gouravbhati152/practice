@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220243755",
+      "sessionId": "sess-pyspark",
+      "question": "How do you ensure code quality?",
+      "answer": "I follow a few practices to maintain code quality.\n- I write modular and reusable code.\n- I use meaningful variable and function names.\n- I separate business logic from API and database logic.\n- I handle exceptions properly.\n- I validate incoming API data.\n- I test positive and negative scenarios.\n- I review existing code before making changes.\n- I try to avoid unnecessary changes to existing business logic.\nI also make sure that new changes do not break existing functionality."
+    },
+    {
       "id": "qa-1796220220503",
       "sessionId": "sess-pyspark",
       "question": "Have you ever optimized an existing application?",
