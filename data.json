@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220380644",
+      "sessionId": "sess-pyspark",
+      "question": "What happens if you cannot complete a task before the deadline?",
+      "answer": "If I realize that I cannot complete a task within the deadline, I inform my manager as early as possible.\n\nI explain the reason, the current progress and the challenges I am facing.\n\nI also provide a realistic estimate of the remaining work.\n\nIf possible, I suggest an alternative approach or identify whether some parts can be delivered earlier.\n\nI believe communication is important because informing someone at the last moment can affect the entire team's planning."
+    },
+    {
       "id": "qa-1796220359912",
       "sessionId": "sess-pyspark",
       "question": "How do you prioritize multiple tasks?",
