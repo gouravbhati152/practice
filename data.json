@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220283380",
+      "sessionId": "sess-pyspark",
+      "question": "How do you handle database performance issues?",
+      "answer": "First, I identify whether the problem is related to a slow query, missing indexes, unnecessary joins or excessive database calls.\n\nThen I follow these steps:\n1. Check the execution plan.\n2. Identify expensive queries.\n3. Check whether appropriate indexes are available.\n4. Avoid fetching unnecessary columns.\n5. Optimize joins and filtering conditions.\n6. Use pagination for large datasets.\n7. Avoid unnecessary queries inside loops.\n8. Use bulk operations wherever appropriate.\nI also check whether the issue is coming from the database or the application layer."
+    },
+    {
       "id": "qa-1796220243755",
       "sessionId": "sess-pyspark",
       "question": "How do you ensure code quality?",
