@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796221309276",
+      "sessionId": "sess-pyspark",
+      "question": "what if the client requirement has been changes at last moment?",
+      "answer": "I understand that requirement changes are common in software development, especially when working on client-based projects.\n\nIf a client changes the requirement at the last moment, I would first try to understand the new requirement and the reason behind the change.\n\nThen I would analyze its impact on the existing functionality, development effort and delivery timeline.\n\nIf the change is small, I would try to accommodate it without affecting the existing delivery.\n\nIf it is a major change, I would discuss the additional effort and possible impact on the deadline with my manager and client.\n\nI would also prioritize the changes based on business requirements and make sure that proper testing is done before delivery.\n\nI believe the key is to be flexible with changing requirements while maintaining code quality and delivery commitments."
+    },
+    {
       "id": "qa-1796220568092",
       "sessionId": "sess-pyspark",
       "question": "Have you mentored or helped junior developers?",
