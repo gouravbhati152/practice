@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796219620033",
+      "sessionId": "sess-pyspark",
+      "question": "Explain one challenging task you handled.",
+      "answer": "One of the challenging tasks I handled was implementing **partial redemption handling in our Structured Product Maturity project**.\n\nLet me explain with an example.\n\nSuppose a customer initially purchases 50 debentures. and user did calculation for various tax-related fields, such as tax outflow before and after provision, pre-tax IRR, post-tax IRR, and other related values. These calculated values are saved in the database against the original 50 debentures with an active flag.\n\nNow, suppose the customer redeems 10 debentures. In this case, 10 debentures become EXIT and the remaining 40 stay LIVE.\n\nThe challenge was that the existing tax calculations were based on all 50 debentures. However, after redemption, the tax-related values also needed to be adjusted according to the 10 exited and 40 remaining debentures.\n\nInitially, the existing database record contained calculations for all 50 debentures, so we needed to distribute the relevant values correctly between the EXIT and LIVE records without creating duplicate or incorrect calculations.\n\nAfter discussing the business requirements with the team, we decided to implement a **scheduled AWS Lambda process**.\n\nI developed a scheduler that fetches newly created redemption transactions based on the last successful execution timestamp maintained in an audit table.\n\nThe process identifies the original purchase and its corresponding redemption transactions, recalculates the tax-related values based on the redeemed and remaining quantities, deactivates the previous provision record, and creates separate EXIT and LIVE records with their respective quantities and calculations.\n\nI also handled multiple partial redemption scenarios, including redemptions happening on the same date and on different dates.\n\nThis was challenging because I had to maintain data consistency, handle incremental processing, and ensure that every redemption was processed correctly without affecting existing calculations."
+    },
+    {
       "id": "qa-1796219024536",
       "sessionId": "sess-pyspark",
       "question": "What are your roles and responsibilities?",
