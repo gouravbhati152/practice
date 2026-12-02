@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220435452",
+      "sessionId": "sess-pyspark",
+      "question": "How do you handle pressure?",
+      "answer": "I handle pressure by staying calm and breaking the work into smaller tasks.\n\nI first identify the most important issue and focus on resolving it.\n\nFor example, when working on complex redemption logic in my current project, there were multiple business conditions to handle.\n\nInstead of implementing everything together, I divided the logic into smaller scenarios and tested each one separately.\n\nThis helped me manage the complexity and complete the task systematically."
+    },
+    {
       "id": "qa-1796220419854",
       "sessionId": "sess-pyspark",
       "question": "What if a team member is not contributing?",
