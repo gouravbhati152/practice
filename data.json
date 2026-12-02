@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796219959918",
+      "sessionId": "sess-pyspark",
+      "question": "What was the most complex bug you resolved?",
+      "answer": "ccc"
+    },
+    {
       "id": "qa-1796219620033",
       "sessionId": "sess-pyspark",
       "question": "Explain one challenging task you handled.",
