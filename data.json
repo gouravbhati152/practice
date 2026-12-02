@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220359912",
+      "sessionId": "sess-pyspark",
+      "question": "How do you prioritize multiple tasks?",
+      "answer": "I prioritize tasks based on business impact, urgency and deadlines.\n\nFor example, if there is a production issue, I will prioritize that first because it directly affects the application.\n\nAfter that, I focus on client-critical requirements and tasks with approaching deadlines.\n\nFor regular development tasks, I break them into smaller activities and estimate the time required.\n\nIf multiple tasks have the same priority, I discuss them with my manager to understand which one should be completed first."
+    },
+    {
       "id": "qa-1796220331131",
       "sessionId": "sess-pyspark",
       "question": "How do you start your day?",
