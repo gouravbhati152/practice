@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220220503",
+      "sessionId": "sess-pyspark",
+      "question": "Have you ever optimized an existing application?",
+      "answer": "Yes, I have optimized an existing application in my current project.\n\nAs the application started running in production, the amount of data increased gradually. Over time, we noticed that some API endpoints were taking longer than expected to return responses.\n\nSo, I started investigating the issue. First, I checked the AWS CloudWatch logs to understand the API execution time and identify where the delay was occurring.\n\nAfter analyzing the code and database queries, I identified a few performance bottlenecks:\n\n1. Unnecessary column fetching: We were fetching all columns from the database, even though the API required only a few fields. So, I optimized the queries to fetch only the required columns.\n\n2. Pagination: Some APIs were returning all records in a single response. I implemented pagination so that records were fetched in smaller batches instead of loading everything at once.\n\n3. Database indexing: I reviewed frequently used filter and search conditions and identified columns where indexing could improve query performance.\n\n4. Query optimization: I reviewed SQL queries and ORM operations to avoid unnecessary database hits and optimized joins wherever required.\n\n5. Response payload optimization: I removed unnecessary fields from API responses to reduce the amount of data transferred between the backend and frontend.\n\nAfter implementing these optimizations, the API became more efficient, database load was reduced, and response times improved.\n\nOverall, this experience taught me that application performance is not just about writing efficient code; database queries, data volume, and API response design also play an important role."
+    },
+    {
       "id": "qa-1796219994160",
       "sessionId": "sess-pyspark",
       "question": "How do you handle production issues?",
