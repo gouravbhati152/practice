@@ -19,6 +19,12 @@
   ],
   "qas": [
     {
+      "id": "qa-1796220528572",
+      "sessionId": "sess-pyspark",
+      "question": "How do you handle changing client requirements?",
+      "answer": "I first try to understand the updated requirement and why the client needs the change.\n\nThen I analyze its impact on the existing application, database and business logic.\n\nI discuss the technical feasibility and possible impact with my team.\n\nAfter getting clarity, I update the implementation plan and make the required changes.\n\nI also ensure that the new requirement does not break existing functionality through regression testing."
+    },
+    {
       "id": "qa-1796220467811",
       "sessionId": "sess-pyspark",
       "question": "Have you ever made a mistake in production? How did you handle it?",
